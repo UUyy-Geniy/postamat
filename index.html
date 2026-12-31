@@ -58,7 +58,7 @@ canvas{display:block;width:100%;touch-action:none;-webkit-user-select:none;user-
 .mid{justify-content:center}.hero{height:180px;flex:none}
 .play{flex:1;min-height:0;position:relative;background:#fbd9c6}.play canvas{position:absolute;inset:0;height:100%}
 .over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;background:#fff8f3e8}.over p{margin:0;font-size:18px;max-width:22em}.over[hidden]{display:none}
-.code{font:800 clamp(36px,13vw,60px)/1 Unbounded,sans-serif;background:var(--lemon);border-radius:14px;padding:26px 10px;text-align:center;user-select:all}
+.code{font:800 clamp(36px,13vw,60px)/1 Unbounded,sans-serif;color:#3b0b16;text-shadow:none;background:var(--lemon);border-radius:14px;padding:26px 10px;text-align:center;user-select:all}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flake{display:none}}
 .full,.lens,.gacha{position:relative;overflow:hidden;flex:1;min-height:0}.lens{flex:1 1 50%;background:var(--ink)}
 .photo,.photo>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.lens .photo{transition:transform .7s cubic-bezier(.3,.9,.3,1)}
@@ -131,7 +131,7 @@ html:not(.real) .shot,html:not(.real) .win{position:absolute;inset:0;overflow:hi
 .real .lens .shot.land{width:min(95%,calc((100% - 52px)*2));height:auto;padding:12px 12px 40px}.real .lens .land .win{position:relative;inset:auto;aspect-ratio:var(--ar)}html:not(.real) .land .win{inset:auto 0;top:50%;translate:0 -50%;aspect-ratio:var(--ar)}
 .real .lens .pts{right:16px;bottom:9px;background:none;color:#6b3a40;padding:0;font-size:16px}.real .tight{background:none}.real .ans{background:#f2dfc4 var(--paper);background-blend-mode:multiply;color:var(--ink);border-radius:3px;box-shadow:0 4px 9px #0007}.real .ans.bad{background:#a3515c;color:#fff;box-shadow:none}
 .wait .scene{visibility:hidden}.wait body{background:#6d587f}.wait body::before{content:"Подходим к постамату…";position:fixed;inset:0;display:grid;place-items:center;color:#fff;font-weight:600;font-size:18px}
-</style><script>document.documentElement.classList.add('wait');setTimeout(()=>document.documentElement.classList.remove('wait'),9000)</script><link rel="modulepreload" href="v10e3bfe0/kit3.js"><link rel="modulepreload" href="v10e3bfe0/toys3.js"><link rel="modulepreload" href="v10e3bfe0/three.module.min.js"><style>.lock{position:fixed;inset:0;margin:0;display:grid;place-items:center;padding:32px;text-align:center;font-size:20px;font-weight:600;color:#fff;background:#6d587f}</style></head><body>
+</style><script>document.documentElement.classList.add('wait');setTimeout(()=>document.documentElement.classList.remove('wait'),9000)</script><link rel="modulepreload" href="vb1474809/kit3.js"><link rel="modulepreload" href="vb1474809/toys3.js"><link rel="modulepreload" href="vb1474809/three.module.min.js"><style>.lock{position:fixed;inset:0;margin:0;display:grid;place-items:center;padding:32px;text-align:center;font-size:20px;font-weight:600;color:#fff;background:#6d587f}</style></head><body>
 <div class="scene" id="scene">
 <svg class="back" viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 190q130-80 270-20t290-30 240 40v220H0z" fill="#fde6da"/><g fill="#b65a68"><path d="M70 320 130 120l60 200zM620 310 690 90l70 220z"/></g><g fill="#fff8f3"><path d="m111 184 19-64 19 64q-19-14-38 0zM664 172l26-82 26 82q-26-18-52 0z"/></g><path d="M0 290q200-50 400-10t400-10v130H0z" fill="#fff8f3"/></svg>
 <main><div class="roof"></div><div class="box"><div class="screen"><span class="bag"></span><h1 id="hi"></h1><p id="msg" aria-live="polite"></p></div><div class="grid" id="grid"></div></div><div class="preview" id="pv" hidden>Черновик на заглушках. Жёлтые подписи увидите только вы.<button class="btn" id="reset">Пройти заново</button></div></main>
@@ -139,7 +139,7 @@ html:not(.real) .shot,html:not(.real) .win{position:absolute;inset:0;overflow:hi
 <dialog id="dlg" aria-labelledby="ttl"><header><h2 id="ttl"></h2><span class="bag" id="bag"></span><button class="x" id="close" aria-label="Закрыть">×</button></header><div id="body"></div></dialog>
 <script>
 (async () => {
-  const D = 'v10e3bfe0/', N = 11, fail = t => { document.documentElement.classList.remove('wait'); document.body.innerHTML = '<p class="lock">' + t + '</p>'; };
+  const D = 'vb1474809/', N = 11, fail = t => { document.documentElement.classList.remove('wait'); document.body.innerHTML = '<p class="lock">' + t + '</p>'; };
   let k = location.hash.slice(1), old = ''; try { old = localStorage.getItem('postamat-key') || ''; } catch {}
   if (!/^[\w-]{22}$/.test(k)) k = old;
   if (!k) return fail('Этот постамат открывается только по коду с листочка. Наведи на него камеру ещё раз.');
